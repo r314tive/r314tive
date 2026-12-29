@@ -1,20 +1,17 @@
 # Ilmar Yunusov
 
-I work on PostgreSQL performance, replication and recovery. My background is in mathematics.
+## PostgreSQL
 
-On [pgcraft](https://pgcraft.tech/) I write about [making bulk updates resumable](https://pgcraft.tech/case-notes/massive-update-delete/) and [checking backups by restoring them](https://pgcraft.tech/case-notes/backup-verification/).
+- [pgworkbench](https://github.com/r314tive/postgres-experiment-workbench) — SQL experiments on disposable PostgreSQL clusters.
+- [Wait sampling](https://github.com/r314tive/postgres-experiment-workbench/tree/main/research/wait-sampling) — 17 consecutive `Lock:transactionid` samples with 1, 17 or 33 waiting requests.
+- [pgcraft](https://pgcraft.tech/) — [Resumable bulk updates and deletes](https://pgcraft.tech/case-notes/massive-update-delete/) · [Testing restores from object storage](https://pgcraft.tech/case-notes/backup-verification/)
 
-## PostgreSQL experiments
+## Streaming algorithms
 
-I built [pgworkbench](https://github.com/r314tive/postgres-experiment-workbench) to share reproducible test cases. You can change the SQL or the checks and run the experiment again on a fresh PostgreSQL cluster.
+- [The read complexity of exact online sample histograms](https://zenodo.org/records/25738437/files/01-read-complexity.pdf) (PDF)
+- [The state cost of optimal reads in online histogram sampling](https://zenodo.org/records/25738437/files/02-state-cost.pdf) (PDF)
 
-I sampled a backend every 20 ms and saw `Lock:transactionid` 17 times in a row. [How many requests waited?](https://github.com/r314tive/postgres-experiment-workbench/tree/main/research/wait-sampling) I got the same pattern with 1, 17 and 33 waiting requests.
-
-## Research on streaming algorithms
-
-You decide whether to read each letter of a stream before you know if it's the last one. You only need the letter counts in a uniform sample of distinct positions. How much can you skip, and what do you have to remember?
-
-[Two preprints on Zenodo](https://doi.org/10.5281/zenodo.25738437) · [Code and proofs](https://github.com/r314tive/exact-online-histograms) · [Open problem and checker](https://github.com/r314tive/exact-online-histograms/issues/1)
+[Preprints on Zenodo](https://doi.org/10.5281/zenodo.25738437) · [Code and proofs](https://github.com/r314tive/exact-online-histograms) · [Open problem](https://github.com/r314tive/exact-online-histograms/issues/1) · [Checker](https://github.com/r314tive/exact-online-histograms/blob/main/preprints/supplement/clock/challenge.py)
 
 ---
 
