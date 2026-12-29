@@ -8,10 +8,19 @@
 
 ## Streaming algorithms
 
+**A–B** · [DOI 10.5281/zenodo.25738437](https://doi.org/10.5281/zenodo.25738437)
+
 - [The read complexity of exact online sample histograms](https://zenodo.org/records/25738437/files/01-read-complexity.pdf) (PDF)
 - [The state cost of optimal reads in online histogram sampling](https://zenodo.org/records/25738437/files/02-state-cost.pdf) (PDF)
 
-[Preprints on Zenodo](https://doi.org/10.5281/zenodo.25738437) · [Code and proofs](https://github.com/r314tive/exact-online-histograms) · [Open problem](https://github.com/r314tive/exact-online-histograms/issues/1) · [Checker](https://github.com/r314tive/exact-online-histograms/blob/main/preprints/supplement/clock/challenge.py)
+**C–F** · [DOI 10.5281/zenodo.25758249](https://doi.org/10.5281/zenodo.25758249)
+
+- [Optimal reads and state bounds for online sample histograms](https://zenodo.org/records/25758249/files/optimal-reads-and-state-bounds.pdf) (PDF)
+- [The price of a state limit in exact online sampling](https://zenodo.org/records/25758249/files/price-of-a-state-limit.pdf) (PDF)
+- [Hidden read probabilities in exact online sampling](https://zenodo.org/records/25758249/files/private-weights.pdf) (PDF)
+- [Open intervals of hidden probabilities in finite stochastic machines](https://zenodo.org/records/25758249/files/hidden-intervals.pdf) (PDF)
+
+[Code and proofs](https://github.com/r314tive/exact-online-histograms) · [179-state solution](https://github.com/r314tive/exact-online-histograms/issues/1#issuecomment-8197033511) · [Checker](https://github.com/r314tive/exact-online-histograms/blob/main/preprints/supplement/clock/challenge.py)
 
 ---
 
