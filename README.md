@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wired-night.png">
+  <img src="assets/wired-day.png" width="100%" alt="">
+</picture>
+
 # Ilmar
 
 PostgreSQL DBA with a background in mathematics.
