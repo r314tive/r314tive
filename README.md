@@ -1,4 +1,4 @@
-# Ilmar Yunusov
+# Ilmar
 
 PostgreSQL DBA with a background in mathematics.
 
